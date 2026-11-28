@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NationLens — National Statistics Explorer</title>
+<meta name="description" content="Explore real national statistics for 12 countries: population, GDP, GDP per capita, life expectancy, surface area and growth, from the World Bank.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <div class="brand">
+      <h1>Nation<span>Lens</span></h1>
+      <p>National statistics, plainly shown — 12 countries, real figures.</p>
+    </div>
+    <nav class="nav" id="nav">
+      <a href="#/" data-route="home">Overview</a>
+      <a href="#/indicators" data-route="indicators">Indicators</a>
+      <a href="#/compare" data-route="compare">Compare countries</a>
+      <a href="#/sources" data-route="sources">Sources &amp; methods</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="view"></main>
+<footer class="site-foot">
+  NationLens is an independent statistics explorer. All figures come from the
+  World Bank&rsquo;s World Development Indicators (population, GDP, GDP per
+  capita, life expectancy, surface area, GDP growth), with world totals from
+  the United Nations World Population Prospects 2024 and the World Bank.
+  Figures were read on 27 November 2026. Population density is derived here
+  from population and surface area. See Sources &amp; methods for every
+  indicator code and year.
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
